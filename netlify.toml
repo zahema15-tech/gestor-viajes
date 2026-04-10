@@ -1,0 +1,12 @@
+[build]
+  command = "node replace-env.js"
+  publish = "."
+
+[build.environment]
+  # Estos valores serán sobrescritos por las variables de entorno en Netlify
+  SUPABASE_URL = ""
+  SUPABASE_ANON_KEY = ""
+
+[context.production.environment]
+  SUPABASE_URL = ""
+  SUPABASE_ANON_KEY = ""
